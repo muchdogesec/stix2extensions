@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/muchdogesec/stix2extensions/main/manually_generated/schemas/properties/identity-obstracts-intelligence-requirements.json",
+  "title": "Obstracts intelligence requirements",
+  "type": "object",
+  "properties": {
+    "extension_type": {
+      "const": "property-extension"
+    },
+    "monitoring_regions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^([A-Z]{2}|[a-z]+(-[a-z]+)*)$"
+      },
+      "uniqueItems": true
+    },
+    "priority_topics": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z_]+$"
+      },
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "extension_type",
+    "monitoring_regions",
+    "priority_topics"
+  ],
+  "additionalProperties": false
+}

@@ -10,6 +10,24 @@ stix2extensions will allow you to;
 
 ---
 
+## Generation policy
+
+Use Automodel for new extension definitions. Add the Python definition under
+`stix2extensions/definitions/`, register it in the corresponding package, and
+run `python generate_all.py` to regenerate the schema and Extension Definition
+under `automodel_generated/`.
+
+If Automodel cannot represent a required STIX property or schema constraint,
+extend the generator and verify that the generated output preserves the
+intended contract. If that work needs to be deferred, document the reason for
+the manual definition in the pull request.
+
+The Obstracts intelligence requirements v1.0.0 definition is a manual
+exception. Its schema validates the nested `property-extension` payload and
+preserves the constraints of the existing Obstracts export.
+
+---
+
 ## 0. Set up 
 
 ### 0.1 Install the requirements

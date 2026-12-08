@@ -69,6 +69,17 @@ Which prints the STIX object.
 }
 ```
 
+### Obstracts intelligence requirements
+
+Obstracts exports team industries in the STIX 2.1 Identity's `sectors` field.
+Monitoring regions and priority topics appear under
+`extensions["extension-definition--4487d41c-5e56-4fc4-befd-52e04d9be78e"]`.
+Apply the schema to that nested object. Both arrays are required and can be
+empty. Monitoring regions use ISO 3166-1 alpha-2 country codes or STIX region
+identifiers. Priority topics use Obstracts incident classification identifiers.
+
+[Extension Definition](manually_generated/extension-definitions/properties/identity_obstracts_intelligence_requirements.json) · [JSON Schema](manually_generated/schemas/properties/identity-obstracts-intelligence-requirements.json)
+
 ### Misc
 
 Note, this repository also contains two scripts under `stix2extensions/tools`; 1) `creditcard2stix.py`, and 2) `crypto2stix.py`. These are utilities we use in our products to generate enrichments to the `cryptocurrency-wallet`, `cryptocurrency-transaction`, and `bank-card` objects.
