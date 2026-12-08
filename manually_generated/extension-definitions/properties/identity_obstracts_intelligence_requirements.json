@@ -1,0 +1,15 @@
+{
+    "type": "extension-definition",
+    "spec_version": "2.1",
+    "id": "extension-definition--4487d41c-5e56-4fc4-befd-52e04d9be78e",
+    "created_by_ref": "identity--a1f2e3ed-6241-5f05-ac2e-3394213b8e08",
+    "created": "2026-12-07T00:00:00.000Z",
+    "modified": "2026-12-07T00:00:00.000Z",
+    "name": "Obstracts intelligence requirements",
+    "description": "Monitoring regions and priority topics for an organization's intelligence requirements.",
+    "schema": "https://raw.githubusercontent.com/muchdogesec/stix2extensions/main/manually_generated/schemas/properties/identity-obstracts-intelligence-requirements.json",
+    "version": "1.0.0",
+    "extension_types": [
+        "property-extension"
+    ]
+}
