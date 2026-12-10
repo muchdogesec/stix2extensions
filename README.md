@@ -84,10 +84,6 @@ identifiers. Priority topics use Obstracts incident classification identifiers.
 
 Note, this repository also contains two scripts under `stix2extensions/tools`; 1) `creditcard2stix.py`, and 2) `crypto2stix.py`. These are utilities we use in our products to generate enrichments to the `cryptocurrency-wallet`, `cryptocurrency-transaction`, and `bank-card` objects.
 
-## Support
-
-[Minimal support provided via the DOGESEC community](https://community.dogesec.com).
-
 ## License
 
 [Apache 2.0](/LICENSE).
